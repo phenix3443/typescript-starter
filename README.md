@@ -9,8 +9,6 @@
 
 <a href="#overview">Overview</a> · <a href="#development">Development</a> · <a href="https://github.com/phenix3443/typescript-starter/issues">Issues</a>
 
-
-
 </div>
 <!-- studio-header:end -->
 
@@ -49,3 +47,5 @@ npm run fmt    # trunk fmt
 
 </div>
 <!-- studio-support:end -->
+
+<!-- markdownlint-configure-file { "MD033": { "allowed_elements": ["a", "div", "img"] }, "MD041": { "allow_preamble": true } } -->

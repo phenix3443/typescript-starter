@@ -1,2 +1,0 @@
-# 组织模板渲染的空徽章行会留下连续空行，prettier 会折叠，导致 render-readme.py --check 失败
-README.md
