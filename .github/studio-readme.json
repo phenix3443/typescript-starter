@@ -1,0 +1,10 @@
+{
+  "title": "typescript-starter",
+  "description": "TypeScript project template.",
+  "navigation": {
+    "Overview": "#overview",
+    "Development": "#development",
+    "Issues": "https://github.com/phenix3443/typescript-starter/issues"
+  },
+  "badges": []
+}
